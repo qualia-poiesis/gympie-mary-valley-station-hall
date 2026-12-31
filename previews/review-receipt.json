@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 304384,
-    "path": "\\\\?\\C:\\github\\poiesis\\gympie-mary-valley-station-hall\\dist\\gympie-mary-valley-station-hall.10d",
+    "path": "\\/?/<workspace>/poiesis/gympie-mary-valley-station-hall/dist/gympie-mary-valley-station-hall.10d",
     "sha256": "fae42a0a369b7b337091d3d2a07332dd71aba6e1ed7827be35617f85e5e24c28"
   },
   "textures": {
