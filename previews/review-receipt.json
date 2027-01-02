@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 939648,
-    "path": "\\\\?\\C:\\github\\poiesis\\gympie-mary-valley-station-hall\\dist\\gympie-mary-valley-station-hall.10d",
+    "path": "gympie-mary-valley-station-hall/dist/gympie-mary-valley-station-hall.10d",
     "sha256": "b1dab19090d288819a3f6d5d0f517bd8f6f3d718e7e7455dc1ce23e77545f2c3"
   },
   "textures": {
     "asset_key": "outputs/gympie-mary-valley-station-hall.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\gympie-mary-valley-station-hall\\dist\\gympie-mary-valley-station-hall.hmc",
+    "hmc_path": "gympie-mary-valley-station-hall/dist/gympie-mary-valley-station-hall.hmc",
     "hmc_sha256": "3091ff7f2549680801ffc89b34d1fa29ae89f7a6aa008f5e01cc55b32d6ee7f1",
     "requested": 0,
     "resident": 0
